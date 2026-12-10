@@ -17,8 +17,8 @@
   },
   "stats": {
     "visits": "54M+",
-    "favorites": "205,300+",
-    "likes": "523,500+",
+    "favorites": "205,400+",
+    "likes": "523,600+",
     "onlineNow": "0+",
     "serverSize": 6,
     "active": true,
@@ -79,7 +79,7 @@
       "path": "/",
       "title": "Pickaxe Tycoon Guide",
       "priority": "1.0",
-      "lastUpdated": "2026-12-09"
+      "lastUpdated": "2026-12-10"
     },
     {
       "path": "/calculator/",
@@ -91,7 +91,7 @@
       "path": "/codes/",
       "title": "Pickaxe Tycoon Codes",
       "priority": "0.9",
-      "lastUpdated": "2026-12-09"
+      "lastUpdated": "2026-12-10"
     },
     {
       "path": "/tier-list/",
@@ -127,15 +127,15 @@
   "sync": {
     "robloxUniverseId": "10081194651",
     "robloxPlaceId": "73814003954154",
-    "lastSyncAt": "2026-12-09T19:58:49.918Z",
+    "lastSyncAt": "2026-12-10T21:58:03.273Z",
     "lastSyncSource": "roblox-games-api",
     "descriptionChanged": false,
     "raw": {
-      "visits": 54308992,
-      "favoritedCount": 205339,
-      "playing": 355,
-      "upVotes": 523542,
-      "downVotes": 5364,
+      "visits": 54343806,
+      "favoritedCount": 205448,
+      "playing": 295,
+      "upVotes": 523682,
+      "downVotes": 5366,
       "robloxUpdated": "2026-07-23T16:42:41.431Z",
       "robloxCreated": "2026-04-25T11:50:59.299Z",
       "descriptionHash": "5f4393830fa1e278",
